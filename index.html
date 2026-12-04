@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Porfolio</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+    <link
+      rel="manifest"
+      href="./manifest.json"
+
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="encabezado">
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <a class="nombre" href="#inicio">Facundo <span>Ruiz</span></a>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#seccion2">Sobre mí</a></li>
+          <li><a href="#seccion3">Tecnologías</a></li>
+          <li><a href="#seccion4">Proyectos</a></li>
+          <li><a href="#seccion5">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+    
+    <ul>
+      <button id="boton-tema" class="boton-tema" aria-label="Cambiar a modo oscuro">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      </ul>
+
+    <section class="hero" id="inicio">
+      <div class="hero-imagen">
+        <img src="img/pepe.png" alt="Foto de perfil" />
+        <div class="redes">
+          <a href="#">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="#">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-texto">
+        <div class="detalle-titulo">DESARROLLADOR JUNIOR</div>
+        <h2 class="titulo-nombre" id="seccion2">Hola, soy <span>Facundo Ruiz</span></h2>
+        <h3 class="subtitulo-hero">Estudiante y Emprendedor</h3>
+
+        <p>
+          Soy estudiante del tercer año de la Tecnicatura Superior en Analisis de Sistemas. 
+          A traves del cursado nos hemos enfocado en el manejo de las estructuras de distintas 
+          inteligencias como PHP, C++, Python como lenguajes de backend y HTML, CSS y actualmente 
+          JavaScript como lenguajes frontend. Hemos adquirido tambien, capacidades en manteminiento de 
+          computadoras, y habilidades frentte al publico gracias a algunas capacitaciones brindadas.
+          En particular me enfoco en el manejo de Python, con muy poco manejo de frontend, mientras que 
+          a su vez mantengo un emprendimiento de venta de mates pintados.
+        </p>
+      </div>
+    </section>
+    <!-- ==========================
+        SECCIÓN TECNOLOGIAS
+    ========================== -->
+    <section class="tecnologias">
+      <!-- Título de la sección -->
+      <h2 id="seccion3">Tecnologías</h2>
+      <p class="seccion-intro">Herramientas y lenguajes con los que trabajo y sigo aprendiendo.</p>
+      
+      <!-- Contenedor general de las tarjetas -->
+      <div class="grid-tecnologias">
+        
+        <!-- Tarjeta 1 -->
+        <div class="card-tecnologia">
+          
+          <h3>Lenguajes</h3>
+
+          <div class="tec-iconos">
+
+            <div class="tecnologia">
+              <i class="devicon-php-plain colored"></i>
+              <span>PHP</span>
+            </div>
+            <div class="tecnologia">
+              <i class="devicon-cplusplus-plain colored"></i>
+              <span>C++</span>
+            </div>
+            <div class="tecnologia">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+              />
+              <span>Python</span>
+            </div>
+            <div class="tecnologia">
+              <i class="devicon-javascript-plain colored"></i>
+              <span>JavaScript</span>
+            </div>
+            
+          </div>
+        </div>
+        
+        <!-- Tarjeta 2 -->
+        <div class="card-tecnologia">
+          <h3>Desarrollo Web</h3>
+          
+          <div class="tec-iconos">
+            
+            <div class="tecnologia">
+              <i class="devicon-html5-plain colored"></i>
+              <span>HTML5</span>
+            </div>
+            <div class="tecnologia">
+              <i class="devicon-css3-plain colored"></i>
+              <span>CSS3</span>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="card-tecnologia">
+          <h3>Bases de Datos</h3>
+          
+          <div class="tec-iconos">
+
+            <div class="tecnologia">
+              <i class="devicon-mysql-plain colored"></i>
+              <span>MySQL</span>
+            </div>
+            <div class="tecnologia">
+              <img src="img/access-svgrepo-com.svg" alt="Microsoft Access" />
+              <span>Microsoft Access</span>
+            </div>
+            
+          </div>
+
+        </div>
+        
+        <!-- Tarjeta 4 -->
+        <div class="card-tecnologia">
+          <h3>Herramientas</h3>
+
+          <div class="tec-iconos">
+
+            <div class="tecnologia">
+              <i class="devicon-vscode-plain colored"></i>
+              <span>Visual Studio Code</span>
+            </div>
+            <div class="tecnologia">
+              <i class="devicon-git-plain colored"></i>
+              <span>Git</span>
+            </div>
+            <div class="tecnologia">
+              <i class="devicon-github-original colored"></i>
+              <span>GitHub</span>
+            </div>
+            
+          </div>
+
+        </div>
+
+        <!-- Tarjeta 5 -->
+        <div class="card-tecnologia">
+          <h3>Actualmente Profundizando</h3>
+
+          <div class="tec-iconos">
+
+            <div class="tecnologia">
+              <img src="img/pwa-svgrepo-com.svg" alt="Progressive Web App" />
+              <span>Aplicaciones Web Progresivas</span>
+            </div>
+            
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <!-- ==========================
+        SECCIÓN PROYECTOS
+    ========================== -->
+    <section class="proyectos">
+
+        <h2 id="seccion4">Proyectos</h2>
+        <p class="seccion-intro">Algunos de los trabajos en los que he participado.</p>
+
+        <!-- Proyecto 1 -->
+
+        <article class="proyecto">
+
+            <div class="proyecto-header">
+
+                <h3>Sistema de Gestión Escolar</h3>
+
+                <div class="proyecto-links">
+
+                    <a href="#">GitHub</a>
+
+                    <a href="#">Sitio Web</a>
+
+                </div>
+
+            </div>
+
+            <div class="proyecto-contenido">
+
+                <!-- Información -->
+
+                <div class="proyecto-info">
+
+                    <div class="proyecto-tecnologias">
+
+                        <i class="devicon-html5-plain colored"></i>
+
+                        <i class="devicon-css3-plain colored"></i>
+
+                        <i class="devicon-javascript-plain colored"></i>
+
+                        <i class="devicon-mysql-plain colored"></i>
+
+                    </div>
+
+                    <p>
+                        Sistema dedicado a la gestion docente de la 
+                        Institucion de Carreras Superiores N° 6021 
+                        Anexo "El Galpon"
+                    </p>
+
+                </div>
+
+                <!-- Captura principal -->
+
+                <div class="proyecto-demo">
+
+                    <img
+                        src="img/1_01.png"
+                        alt="Captura principal">
+
+                </div>
+
+            </div>
+
+            <!-- Galería -->
+
+            <div class="proyecto-galeria">
+
+                <img
+                    class="captura"
+                    src="img/1_02.png"
+                    alt="Captura 1">
+
+                <img
+                    class="captura"
+                    src="img/1_03.png"
+                    alt="Captura 2">
+                   
+
+                <img
+                    class="captura"
+                    src="img/1_04.png"
+                    alt="Captura 3">
+
+            </div>
+
+        </article>
+
+        <!-- Proyecto 2 -->
+
+        <article class="proyecto">
+
+            <div class="proyecto-header">
+
+                <h3>Portfolio Personal</h3>
+
+                <div class="proyecto-links">
+
+                    <a href="#">GitHub</a>
+
+                    <a href="#">Video Demo</a>
+
+                </div>
+
+            </div>
+
+            <div class="proyecto-contenido">
+
+                <div class="proyecto-info">
+
+                    <div class="proyecto-tecnologias">
+
+                        <i class="devicon-html5-plain colored"></i>
+
+                        <i class="devicon-css3-plain colored"></i>
+
+                        <i class="devicon-javascript-plain colored"></i>
+
+                    </div>
+
+                    <p>
+                        Portfolio personal desarrollado para
+                        presentar proyectos, tecnologías y
+                        experiencia profesional de manera clara
+                        y accesible.
+                    </p>
+
+                </div>
+
+                <div class="proyecto-demo">
+
+                    <img
+                        src="https://picsum.photos/800/500?random=5"
+                        alt="Captura principal">
+
+                </div>
+
+            </div>
+
+            <div class="proyecto-galeria">
+
+                <img
+                    class="captura"
+                    src="https://picsum.photos/300/200?random=6"
+                    alt="Captura 1">
+
+                <img
+                    class="captura"
+                    src="https://picsum.photos/300/200?random=7"
+                    alt="Captura 2">
+
+                <img
+                    class="captura"
+                    src="https://picsum.photos/300/200?random=8"
+                    alt="Captura 3">
+
+            </div>
+
+        </article>
+
+    </section>
+
+    <!-- ==========================
+        SECCIÓN CONTACTO
+    ========================== -->
+    <section class="contacto" id="seccion5">
+      <div class="contacto-icono">
+        <i class="fa-regular fa-envelope"></i>
+      </div>
+
+      <div class="contacto-texto">
+        <h2>Contacto</h2>
+        <p>¿Te gustaría trabajar juntos o tenés alguna consulta? <strong>¡Escribime!</strong></p>
+      </div>
+
+      <a class="boton-contacto" href="mailto:tuemail@ejemplo.com">
+        <i class="fa-solid fa-paper-plane"></i>
+        Enviar mensaje
+      </a>
+    </section>
+
+    <!--JAVASCRIPT-->
+    <script src="js/script.js"></script>
+  </body>
+</html>
